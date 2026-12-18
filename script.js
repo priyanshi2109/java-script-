@@ -1,46 +1,34 @@
-// attribute manipulation
+// programming paradigm = a  programmin,g paradigm is a style or way of programming
 
+// let arr = [1,2,3,4,7,9];
 
-// let div = document.querySelector("#box")
-// console.log(div.attributes.id.value)
-
-// css manipulation
-
-// let div = document.querySelector('div');
-// div.style.backgroundColor = 'red';
-
-// create a website with theme changing functionality 
-
-let button = document.querySelector("button");
-let body= document.querySelector('body');
-let div = document.querySelector("div")
-// let theme = 0;
-// button.addEventListener("click",()=>{
-// if(theme===0){
-//     body.style.backgroundColor= "black";
-//     theme = 1;
+// for(let i=0;i<arr.length;i++){
+//     console.log(arr[i])
 // }
-// else{
-//     body.style.backgroundColor= "white";
-//     theme = 0;
 
-// }
+//  let arrval = arr.map((val)=>{
+//     return val=val*2;
 // })
-//create a website with theme changing functionality  through css
+// console.log(arrval)
 
-button.addEventListener("click",()=>{
-    if(div.className==="light"){
-        body.style.backgroundColor= "black";
-        div.className = "dark";
-    }
-    else{
-        body.style.backgroundColor= "white";
-        div.className = "light";
-    }
-})
 
-// tgrough toggle
-// button.addEventListener("click",()=>{
-//    body.classList.toggle("dark")
 
-// })
+// imparative programming - program step  by step kaise karna hai 
+// declarative programming - what you want only
+
+// functional programming immutability pe focus karta hai
+
+// exmaple 
+
+let arr = [1,2,3,4,5];
+function doublearray(){
+   let result = arr.map((val)=>{
+        return val=val*2;
+    })
+    return result;
+}
+console.log(doublearray())
+console.log(arr)
+
+
+
